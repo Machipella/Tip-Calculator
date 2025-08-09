@@ -1,0 +1,13 @@
+print("Tip Calculator")
+MoneySpent= float(input("How much did you spend?"))
+Tip = int(input("What Percentage do you want to tip? "))
+NoofPeople = int(input("How many people are splitting the bill?"))
+TipAmount = MoneySpent * (Tip/100)
+TotalAmount = MoneySpent + TipAmount
+AmountPerPerson = TotalAmount / NoofPeople
+TipPerPerson = TipAmount / NoofPeople
+print(f"Each person will pay: $ {AmountPerPerson:.2f}")
+print(f"Each person will pay a tip of: $ {TipPerPerson:.2f}")
+#f"{share:.2f}" makes Python show two digits after the dot (like 33.33).
+
+
